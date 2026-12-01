@@ -1,3 +1,4 @@
+// One-line fridge voice: humming since 2019, opened just to stare.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
